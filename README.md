@@ -360,6 +360,7 @@ Tools that bridge Codex with other AI coding agents.
 - [steipete/CodexBar](https://github.com/steipete/CodexBar) - macOS menu bar app showing usage stats for Codex, Claude, Cursor, Gemini without login. On-device parsing. ![GitHub stars](https://img.shields.io/github/stars/steipete/CodexBar?style=flat-square)
 - [ryoppippi/ccusage](https://github.com/ryoppippi/ccusage) - CLI for analyzing Codex/Claude Code usage from local JSONL files. Daily/monthly reports, cost breakdown, MCP server mode. ![GitHub stars](https://img.shields.io/github/stars/ryoppippi/ccusage?style=flat-square)
 - [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) - CLI + TUI + web dashboard tracking token usage across 16+ AI coding platforms. Rust core, contribution graphs, leaderboard. ![GitHub stars](https://img.shields.io/github/stars/junhoyeo/tokscale?style=flat-square)
+- [zaferyalcin/agent-office](https://github.com/zaferyalcin/agent-office) - Local web dashboard that reads Codex session logs to show every running session by project, its state and tokens, plus the 5-hour and weekly rate limits with exact reset times. Also covers Claude Code, Gemini CLI and Antigravity. ![GitHub stars](https://img.shields.io/github/stars/zaferyalcin/agent-office?style=flat-square)
 
 ## Docker & Sandboxing
 
